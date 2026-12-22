@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zak Elgharabli | Mechanical Engineer</title>
+<style>
+:root{--bg:#fff;--fg:#16181b;--mut:#5c636b;--line:#dde0e4}
+@media(prefers-color-scheme:dark){:root{--bg:#111315;--fg:#eceef0;--mut:#a2a9b1;--line:#2c3035}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:24px}
+h1{font-size:2.6rem;margin:48px 0 0}h2{border-top:1px solid var(--line);padding-top:32px;margin-top:48px}
+p.sub{color:var(--mut)}a{color:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+figure{margin:0}img{width:100%;background:#fff;border:1px solid var(--line);border-radius:8px}
+figcaption{color:var(--mut);font-size:.9rem}
+</style></head><body><main>
+<h1>Zak Elgharabli</h1>
+<p class="sub">Mechanical engineer focused on product design, manufacturing and additive. B.S. Mechanical Engineering, Oregon State University, 2026.</p>
+<p><a href="#turbine">Turbine project</a> · <a href="#experience">Experience</a> · <a href="https://github.com/ZakariaElgharabli">GitHub</a></p>
+
+<h2 id="turbine">Wave Energy Turbine</h2>
+<p class="sub">Capstone, Sep 2025 to Jun 2026 · CAD Engineer and Financial Manager, team of five</p>
+<p>A compact turbine to charge underwater devices from a wave energy converter. A radial flux generator is built around the rotor, so there is no external shaft or gearbox. The target was 10 W at 5 V for under $300.</p>
+<p>I built CAD models integrating the hydraulic, turbine and electrical subsystems, and ran STAR-CCM+ CFD to improve blade geometry.</p>
+<div class="grid">
+<figure><img src="images/rotor12.png" alt="12 blade rotor render"><figcaption>12 blade rotor. <a href="drawings/V1_Turbine_Drawings.pdf">Drawings</a></figcaption></figure>
+<figure><img src="images/rotor7.png" alt="7 blade rotor render"><figcaption>7 blade SG6043 rotor. <a href="drawings/SG6043_7_Blade_Drawings.pdf">Drawings</a></figcaption></figure>
+</div>
+<h3>Blade geometry</h3>
+<p>Constant 1.5 in chord, SG6043 sections and about 10 degrees of twist from hub to tip.</p>
+<figure><img src="images/sections.png" alt="Blade sections at five radii"><figcaption>Unwrapped sections at five radii</figcaption></figure>
+<h3>Results</h3>
+<ul><li>CFD estimated 9.66 W at 2.5 m/s and 25 rad/s.</li>
+<li>Bench testing reached 500 mV per phase dry and 360 mV in water, short of the 5 V target.</li>
+<li>Prototype cost was $182.31.</li></ul>
+<h3>Next steps</h3>
+<p>Replace the steel bearings with ceramic or plastic ones and machine an iron stator housing.</p>
+
+<h2 id="experience">Experience</h2>
+<h3>Mechanical Design Intern, Additive Manufacturing</h3>
+<p class="sub">Sherpa Design, Portland · Jun to Sep 2025</p>
+<p>Modeled parts in Siemens NX for 3D printing, ran FDM and SLA printers, supported Carbon DLS jobs and helped prototype across 50+ projects.</p>
+<h3>Skills</h3>
+<p>SolidWorks, Siemens NX, Fusion 360, STAR-CCM+, Granta, GD&amp;T, tolerance analysis, DFM/DFA, additive manufacturing, injection molding, machining. Certified SOLIDWORKS Associate.</p>
+</main></body></html>
