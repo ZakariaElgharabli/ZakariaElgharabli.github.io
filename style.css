@@ -20,3 +20,5 @@ h3{margin-top:36px}figure img{box-sizing:border-box;height:240px;object-fit:cont
 .stats p,.card{border:1px solid var(--line);border-radius:10px;padding:14px;margin:0}.stats b{display:block;font-size:1.6rem;color:var(--ac)}
 .card{display:block;text-decoration:none}.card:hover{border-color:var(--ac)}.card img{height:200px;object-fit:contain;border:0}
 table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.drop{position:relative;display:inline-block}.menu{display:none;position:absolute;left:0;top:100%;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-width:230px;text-align:left}
+.drop:hover .menu,.drop:focus-within .menu{display:block}.menu a{display:block}h2[id]{scroll-margin-top:16px}figure.wide img{height:auto}
