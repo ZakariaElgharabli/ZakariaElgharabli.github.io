@@ -1,0 +1,29 @@
+<!-- Paste into cad.html inside <main>, after the Trebuchet Axle Holder section and before "Drawing sheets".
+     Match the figure and grid class names to the ones already on that page. -->
+<h2 id="hinge">270° Printer Door Hinge</h2>
+<p>A personal project. A 3D printed hinge pair designed to let the glass door of a Bambu Lab P1S swing 270 degrees and park along the side of the printer. It reuses the stock metal hinges and the four stock screws, so there is nothing to buy but filament.</p>
+<p><strong>Status:</strong> Concept. The CAD model and first simulations are done, but it has not been printed or tested on a printer yet.</p>
+<figure>
+  <img src="images/hinge_swing.png" alt="Printer with the glass door shown closed, open at 90 degrees and parked at 270 degrees">
+  <figcaption>Door closed, open at 90 degrees and parked at 270 degrees</figcaption>
+</figure>
+<table>
+  <tr><th>Part</th><th>Function</th><th>Size, mm</th></tr>
+  <tr><td>Socket, 2X</td><td>Slides over the stock metal hinge and carries the new pivot</td><td>40.2 x 24.6 x 22.3</td></tr>
+  <tr><td>Door arm, 2X</td><td>Holds the glass with the stock screws, with a ledge as backup</td><td>100.5 x 55.5 x 43.4</td></tr>
+  <tr><td>Clip, 2X</td><td>Pins the socket to the metal hinge</td><td>36.6 x 24.5 x 12.6</td></tr>
+  <tr><td>Pin, 2X</td><td>Snap-in pivot that drops in from above</td><td>51.3 x 12.8 x 9.5</td></tr>
+</table>
+<div class="grid">
+  <figure><img src="images/hinge_socket.png" alt="Socket"><figcaption>Socket</figcaption></figure>
+  <figure><img src="images/hinge_arm.png" alt="Door arm"><figcaption>Door arm</figcaption></figure>
+  <figure><img src="images/hinge_clip.png" alt="Clip"><figcaption>Clip</figcaption></figure>
+  <figure><img src="images/hinge_pin.png" alt="Pin"><figcaption>Pin</figcaption></figure>
+</div>
+<h3>Stress analysis</h3>
+<p>The door arm was checked in PETG at 45 °C with a 40 N hand load at the free edge of the open door. The estimated safety factor is 2.6 against a target of 2. Stress peaks where the web meets the glass plate, so that corner stayed thick. Trimming the low stress areas took each arm from 84 g to 63 g before the final size changes.</p>
+<div class="grid">
+  <figure><img src="images/hinge_stress.png" alt="Stress plot of the door arm"><figcaption>Door arm, share of material strength used</figcaption></figure>
+  <figure><img src="images/hinge_close.png" alt="Upper hinge assembled on the glass"><figcaption>Upper hinge with the door at 90 degrees</figcaption></figure>
+</div>
+<p><strong>Next step:</strong> print one socket and clip as a fit check, then lock the metal hinges so they cannot turn.</p>
